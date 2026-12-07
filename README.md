@@ -9,6 +9,20 @@ Quatre méthodes prêtes à utiliser pour la formation « Devenir IA-native, une
 - **compte-rendu** : organise les faits, décisions, actions et idées d'une réunion.
 - **proposition-commerciale** : prépare une proposition à partir de vos sources.
 
+## Créer le dépôt de votre entreprise
+
+Cette copie privée devient votre catalogue de skills. Elle contient au départ les quatre skills de la formation ; relisez-les avant de les proposer à votre équipe. Les noms techniques `unkillable-formation-ia` et `formation-ia` restent identiques pour que le catalogue fonctionne. La mention Unkillable Companies dans les manifestes du plugin désigne l'auteur des skills d'origine, pas le propriétaire de votre dépôt.
+
+1. Connectez-vous à GitHub. Sur la page de ce dépôt, cliquez sur **Use this template > Create a new repository**. Choisissez comme **Owner** le compte ou l'organisation GitHub de votre entreprise, donnez un nom au dépôt, sélectionnez **Private**, puis cliquez sur **Create repository**.
+2. Dans votre nouveau dépôt, ouvrez `.claude-plugin/marketplace.json`, puis le crayon **Edit this file**. Dans le bloc `owner`, remplacez uniquement la ligne `"name": "Unkillable Companies"` par `"name": "Nom de votre entreprise"` en gardant les guillemets. Cliquez sur **Commit changes** pour enregistrer. Ce nom identifie le propriétaire du catalogue ; ce n'est pas nécessairement votre identifiant GitHub. Ne changez aucun autre fichier pour l'import initial.
+3. Avant de connecter un outil, vérifiez que la page de votre dépôt affiche **Private**, puis ouvrez `skills/compte-rendu/SKILL.md` et vérifiez que le fichier est visible. Le catalogue référence les fichiers de votre copie, pas ceux du dépôt public.
+4. **Claude** : le raccordement se fait par une personne qui est à la fois **Owner ou Primary Owner** de l'organisation Claude et **Admin** du dépôt sur GitHub. Si vous avez créé le dépôt à l'étape 1, vous en êtes Admin : faites-le vous-même si vous êtes aussi Owner. Suivez le [guide officiel](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization), section « Sync from GitHub ».
+5. **ChatGPT** : l'import se fait par un administrateur de l'espace qui peut lire le dépôt, après les éventuelles approbations exigées par votre organisation GitHub. Suivez le [guide officiel](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
+
+**Claude Code** : si vous aviez déjà installé et activé le plugin public `formation-ia` dans Claude Code, il peut prendre le pas sur la copie privée synchronisée depuis Claude, car les deux portent le même nom. Désactivez votre installation publique dans Claude Code pour utiliser la copie de l'organisation ; ne renommez pas le plugin. [Règles de priorité](https://code.claude.com/docs/en/plugins/loading.md#name-conflicts).
+
+Les instructions suivantes concernent le dépôt public de la formation, pas votre copie privée.
+
 ## Claude sur le web ou en application
 
 **Plugin personnel.** Sur un plan payant, ouvrez **Customize > Plugins > Add > Add marketplace > Add from a repository**, saisissez `go-silex/formation-ia`, puis ouvrez **Discover** et ajoutez `formation-ia`. Dans une organisation, la politique de l'espace peut limiter les marketplaces autorisées. [Instructions officielles](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
