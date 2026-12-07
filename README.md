@@ -9,15 +9,11 @@ Quatre méthodes prêtes à utiliser pour la formation « Devenir IA-native, une
 - **compte-rendu** : organise les faits, décisions, actions et idées d'une réunion.
 - **proposition-commerciale** : prépare une proposition à partir de vos sources.
 
-## Avant de commencer
-
-Les instructions ci-dessous concernent la version publiée sur `main`. Tant que la première version est en cours de revue, les quatre skills sont disponibles sur la branche `feat/skills-v0.1.0`, pas encore sur `main`.
-
 ## Claude sur le web ou en application
 
 **Plugin personnel.** Sur un plan payant, ouvrez **Customize > Plugins > Add > Add marketplace > Add from a repository**, saisissez `go-silex/formation-ia`, puis ouvrez **Discover** et ajoutez `formation-ia`. Dans une organisation, la politique de l'espace peut limiter les marketplaces autorisées. [Instructions officielles](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
 
-Pour installer un skill personnel, téléchargez le dépôt depuis GitHub, puis compressez le dossier du skill choisi, par exemple `skills/compte-rendu`, en ZIP. Dans Claude, ouvrez **Customize > Skills**, cliquez sur **+ > Create skill > Upload a skill** et sélectionnez ce ZIP. L'exécution de code doit être activée. [Instructions officielles](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Pour installer un skill personnel, téléchargez son ZIP : [de-ai-ify](https://github.com/go-silex/formation-ia/releases/latest/download/de-ai-ify.zip), [skillify](https://github.com/go-silex/formation-ia/releases/latest/download/skillify.zip), [compte-rendu](https://github.com/go-silex/formation-ia/releases/latest/download/compte-rendu.zip) ou [proposition-commerciale](https://github.com/go-silex/formation-ia/releases/latest/download/proposition-commerciale.zip). Dans Claude, ouvrez **Customize > Skills**, cliquez sur **+ > Create skill > Upload a skill** et sélectionnez ce ZIP. L'exécution de code doit être activée. [Instructions officielles](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **Distribution à l'organisation.** Sur Team ou Enterprise, un propriétaire peut distribuer des plugins via **Organization settings > Plugins & skills > Marketplaces** ; Cowork et Skills doivent être activés. Pour un ZIP du plugin, choisissez **Add > Upload a plugin**. Pour une synchronisation, choisissez **Add plugins > Sync from GitHub** : le dépôt GitHub de la marketplace d'organisation doit être privé ou interne, et non ce dépôt public. Les membres installent ensuite le plugin disponible depuis **Customize > Plugins > Discover**. [Instructions officielles](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization).
 
@@ -34,7 +30,7 @@ claude plugin install formation-ia@unkillable-formation-ia
 
 ## ChatGPT
 
-Dans **Plugins > Skills > Add > Upload from your computer**, téléversez le skill choisi. Les skills sont disponibles dans les espaces éligibles Business, Enterprise, Healthcare et Edu, selon les réglages de l'espace et la disponibilité du produit ; ils ne sont pas disponibles sur Plus. [Documentation Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+Téléchargez le ZIP du skill choisi parmi les liens ci-dessus, puis téléversez-le dans **Plugins > Skills > Add > Upload from your computer**. Les skills sont disponibles dans les espaces éligibles Business, Enterprise, Healthcare et Edu, selon les réglages de l'espace et la disponibilité du produit ; ils ne sont pas disponibles sur Plus. [Documentation Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 Un administrateur d'un espace éligible peut importer le catalogue GitHub pour l'équipe : dans **Admin Console**, choisissez l'espace, puis **Plugins > Add > Import marketplace**. Dans **Source**, saisissez `https://github.com/go-silex/formation-ia`, laissez **Path** vide, sélectionnez **Import marketplace** et autorisez l'accès GitHub. Vérifiez ensuite les résultats et les règles d'installation du plugin. [Documentation de l'import](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
 
