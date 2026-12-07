@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "formation-ia",
+  "description": "Skills de la formation Devenir IA-native",
+  "author": {
+    "name": "Unkillable Companies",
+    "url": "https://github.com/go-silex"
+  },
+  "homepage": "https://github.com/go-silex/formation-ia",
+  "repository": "https://github.com/go-silex/formation-ia",
+  "version": "0.1.0"
+}

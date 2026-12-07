@@ -1,0 +1,20 @@
+{
+  "name": "unkillable-formation-ia",
+  "interface": {
+    "displayName": "Formation IA"
+  },
+  "plugins": [
+    {
+      "name": "formation-ia",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

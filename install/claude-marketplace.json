@@ -1,0 +1,21 @@
+{
+  "name": "unkillable-formation-ia",
+  "owner": {
+    "name": "Unkillable Companies",
+    "url": "https://github.com/go-silex"
+  },
+  "metadata": {
+    "description": "Skills de la formation Devenir IA-native"
+  },
+  "plugins": [
+    {
+      "name": "formation-ia",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/go-silex/formation-ia/archive/refs/heads/main.zip"
+      },
+      "description": "Skills de la formation Devenir IA-native",
+      "category": "productivity"
+    }
+  ]
+}
