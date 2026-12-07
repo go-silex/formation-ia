@@ -1,6 +1,6 @@
 # Formation IA
 
-Quatre méthodes prêtes à utiliser pour la formation « Devenir IA-native, une étape à la fois ». Un skill explique à votre assistant comment faire une tâche. Les informations de votre entreprise restent dans vos propres sources. Vous relisez et envoyez les résultats vous-même.
+Quatre méthodes prêtes à utiliser pour la formation « Devenir IA-native, une étape à la fois ». Un skill explique à votre assistant comment faire une tâche. Ce dépôt ne contient aucune donnée d'entreprise ; les informations que vous donnez à l'assistant sont traitées selon les règles de l'outil et de votre espace. Vous relisez et envoyez les résultats vous-même.
 
 ## Les quatre skills
 
@@ -15,9 +15,11 @@ Les instructions ci-dessous concernent la version publiée sur `main`. Tant que 
 
 ## Claude sur le web ou en application
 
+**Plugin personnel.** Sur un plan payant, ouvrez **Customize > Plugins > Add > Add marketplace > Add from a repository**, saisissez `go-silex/formation-ia`, puis ouvrez **Discover** et ajoutez `formation-ia`. Dans une organisation, la politique de l'espace peut limiter les marketplaces autorisées. [Instructions officielles](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+
 Pour installer un skill personnel, téléchargez le dépôt depuis GitHub, puis compressez le dossier du skill choisi, par exemple `skills/compte-rendu`, en ZIP. Dans Claude, ouvrez **Customize > Skills**, cliquez sur **+ > Create skill > Upload a skill** et sélectionnez ce ZIP. L'exécution de code doit être activée. [Instructions officielles](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-Pour une organisation Team ou Enterprise, un propriétaire peut distribuer des plugins via **Organization settings > Plugins & skills > Marketplaces**. Attention : Claude ne synchronise pas une marketplace d'organisation depuis un dépôt GitHub public ; utiliser un dépôt privé ou interne de l'organisation, ou téléverser le plugin en ZIP. Les membres installent ensuite le plugin disponible depuis **Customize > Plugins > Discover**. [Instructions officielles](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization).
+**Distribution à l'organisation.** Sur Team ou Enterprise, un propriétaire peut distribuer des plugins via **Organization settings > Plugins & skills > Marketplaces** ; Cowork et Skills doivent être activés. Pour un ZIP du plugin, choisissez **Add > Upload a plugin**. Pour une synchronisation, choisissez **Add plugins > Sync from GitHub** : le dépôt GitHub de la marketplace d'organisation doit être privé ou interne, et non ce dépôt public. Les membres installent ensuite le plugin disponible depuis **Customize > Plugins > Discover**. [Instructions officielles](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization).
 
 ## Claude Code
 
@@ -32,9 +34,9 @@ claude plugin install formation-ia@unkillable-formation-ia
 
 ## ChatGPT
 
-Dans **Skills > Create > Upload from your computer**, téléversez le skill choisi ; les accès dépendent de votre offre et des réglages de votre espace. [Documentation Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+Dans **Plugins > Skills > Add > Upload from your computer**, téléversez le skill choisi. Les skills sont disponibles dans les espaces éligibles Business, Enterprise, Healthcare et Edu, selon les réglages de l'espace et la disponibilité du produit ; ils ne sont pas disponibles sur Plus. [Documentation Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
-Dans un espace Business, un administrateur ou propriétaire peut importer le catalogue GitHub pour l'équipe : **Workspace settings > Plugins > Add > Import marketplace**, puis `go-silex/formation-ia`. [Documentation de l'import](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
+Un administrateur d'un espace éligible peut importer le catalogue GitHub pour l'équipe : dans **Admin Console**, choisissez l'espace, puis **Plugins > Add > Import marketplace**. Dans **Source**, saisissez `https://github.com/go-silex/formation-ia`, laissez **Path** vide, sélectionnez **Import marketplace** et autorisez l'accès GitHub. Vérifiez ensuite les résultats et les règles d'installation du plugin. [Documentation de l'import](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
 
 ## Codex
 
